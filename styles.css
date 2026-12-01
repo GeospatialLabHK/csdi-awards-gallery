@@ -1,3 +1,5 @@
+@import url("exhibit-scale.css");
+
 :root {
     --bg: #e5e5e7;
     --surface: #f5f5f5;
@@ -9,8 +11,8 @@
     --primaryLight: #c5cae9;
     --accent: #ff4081;
 
-    --cardShadow: 0 22px 30px -18px rgba(0, 0, 0, 0.35);
-    --radius: 16px;
+    --cardShadow: 0 1.375rem 1.875rem -1.125rem rgba(0, 0, 0, 0.35);
+    --radius: 1rem;
 }
 
 * {
@@ -35,75 +37,73 @@ body {
         sans-serif;
     background: var(--bg);
     color: var(--ink);
-    transform: scale(1.3);
-    transform-origin: top center;
     min-height: 100vh;
-    width: 100vw;
 }
 
 .timeline {
-    padding: 90px 0 110px;
+    padding: 5.3125rem 0 6.875rem;
     position: relative;
+    isolation: isolate;
 }
 
 .container {
-    width: min(1200px, 92vw);
+    width: min(73.125rem, 92vw);
     margin: 0 auto;
     position: relative;
 }
 
 .hero {
     text-align: center;
-    margin-bottom: 70px;
+    margin-bottom: 4.375rem;
 }
 
 .heroBadge {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 8px 14px;
-    border-radius: 999px;
+    padding: 0.5rem 0.875rem;
+    border-radius: 62.4375rem;
     border: 1px solid rgba(63, 81, 181, 0.25);
     background: rgba(63, 81, 181, 0.1);
     color: var(--primaryDark);
     font-weight: 800;
-    font-size: 12px;
-    letter-spacing: 0.4px;
+    font-size: 0.75rem;
+    letter-spacing: 0.025rem;
 }
 
 .hero h1 {
-    margin-top: 14px;
-    font-size: clamp(28px, 4vw, 44px);
-    letter-spacing: 0.6px;
+    margin-top: 0.875rem;
+    font-size: 2.75rem;
+    letter-spacing: 0.0375rem;
 }
 
 .hero p {
-    margin: 10px auto 0;
-    max-width: 760px;
+    margin: 0.625rem auto 0;
+    max-width: 47.5rem;
     color: var(--muted);
     line-height: 1.6;
 }
 
 .timelineRail {
     position: absolute;
-    top: 190px;
-    bottom: 40px;
+    top: 11.875rem;
+    bottom: 2.5rem;
     left: 50%;
     transform: translateX(-50%);
-    width: 6px;
-    border-radius: 999px;
+    width: 0.375rem;
+    border-radius: 62.4375rem;
     background: linear-gradient(
         180deg,
         rgba(197, 202, 233, 0.65),
         rgba(63, 81, 181, 0.25)
     );
-    box-shadow: 0 0 0 6px rgba(197, 202, 233, 0.12);
+    box-shadow: 0 0 0 0.375rem rgba(197, 202, 233, 0.12);
 }
 
 .timelineItem {
     position: relative;
     width: 100%;
-    margin: 0 0 70px;
+    margin: 0 0 4.375rem;
     display: flex;
     justify-content: flex-start;
 }
@@ -113,21 +113,21 @@ body {
 }
 
 .timelineDot {
-    width: 28px;
-    height: 28px;
+    width: 1.75rem;
+    height: 1.75rem;
     background: var(--primary);
     border-radius: 50%;
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    top: 28px;
+    top: 1.75rem;
     box-shadow:
-        0 0 0 6px rgba(197, 202, 233, 0.35),
-        0 18px 40px rgba(63, 81, 181, 0.25);
+        0 0 0 0.375rem rgba(197, 202, 233, 0.35),
+        0 1.125rem 2.5rem rgba(63, 81, 181, 0.25);
 }
 
 .card {
-    width: min(520px, 92%);
+    width: min(31.625rem, calc(50% - 2.75rem));
     background: var(--surface);
     border-radius: var(--radius);
     box-shadow: var(--cardShadow);
@@ -140,8 +140,8 @@ body {
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 26px 38px -18px rgba(0, 0, 0, 0.42);
+    transform: translateY(-0.25rem);
+    box-shadow: 0 1.625rem 2.375rem -1.125rem rgba(0, 0, 0, 0.42);
 }
 
 .cardTop {
@@ -150,7 +150,7 @@ body {
 
 .imgWrap {
     width: 100%;
-    height: 190px;
+    height: 11.875rem;
     background: linear-gradient(
         135deg,
         rgba(63, 81, 181, 0.12),
@@ -186,73 +186,73 @@ body {
 
 .date {
     position: absolute;
-    top: 12px;
-    right: 12px;
-    padding: 8px 10px;
-    border-radius: 12px;
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0.5rem 0.625rem;
+    border-radius: 0.75rem;
     background: rgba(255, 64, 129, 0.92);
     color: #fff;
     font-weight: 900;
-    letter-spacing: 0.3px;
-    box-shadow: 0 14px 28px rgba(255, 64, 129, 0.25);
+    letter-spacing: 0.01875rem;
+    box-shadow: 0 0.875rem 1.75rem rgba(255, 64, 129, 0.25);
 }
 
 .cardBody {
-    padding: 18px 18px 16px;
+    padding: 1.125rem 1.125rem 1rem;
 }
 
 .cardBody h2 {
-    font-size: 22px;
-    margin-bottom: 8px;
+    font-size: 1.375rem;
+    margin-bottom: 0.5rem;
 }
 
 .cardBody p {
     color: var(--muted);
     line-height: 1.65;
-    margin-bottom: 12px;
+    margin-bottom: 0.75rem;
 }
 
 .meta {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 0.5rem;
     padding: 0;
     margin: 0;
 }
 
 .meta li {
     position: relative;
-    padding-left: 18px;
+    padding-left: 1.125rem;
     color: rgba(33, 33, 33, 0.82);
-    font-size: 14px;
+    font-size: 0.875rem;
 }
 
 .meta li::before {
     content: "";
-    width: 8px;
-    height: 8px;
-    border-radius: 999px;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 62.4375rem;
     background: rgba(63, 81, 181, 0.85);
     position: absolute;
     left: 0;
-    top: 7px;
+    top: 0.4375rem;
 }
 
 .footerNote {
-    margin-top: 18px;
+    margin-top: 1.125rem;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 0.625rem;
     justify-content: center;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 0.8125rem;
 }
 
 .pulse {
-    width: 10px;
-    height: 10px;
-    border-radius: 999px;
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 62.4375rem;
     background: rgba(63, 81, 181, 0.85);
     box-shadow: 0 0 0 0 rgba(63, 81, 181, 0.35);
     animation: pulse 1.4s ease-in-out infinite;
@@ -263,7 +263,7 @@ body {
         box-shadow: 0 0 0 0 rgba(63, 81, 181, 0.35);
     }
     70% {
-        box-shadow: 0 0 0 12px rgba(63, 81, 181, 0);
+        box-shadow: 0 0 0 0.75rem rgba(63, 81, 181, 0);
     }
     100% {
         box-shadow: 0 0 0 0 rgba(63, 81, 181, 0);
@@ -273,17 +273,17 @@ body {
 /* reveal animation */
 .reveal {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(1rem);
     transition:
         opacity 0.55s ease,
         transform 0.55s ease;
 }
 
 .reveal.left {
-    transform: translate(-56px, 16px);
+    transform: translate(-3.5rem, 1rem);
 }
 .reveal.right {
-    transform: translate(56px, 16px);
+    transform: translate(3.5rem, 1rem);
 }
 
 .reveal.show {
@@ -296,43 +296,43 @@ body {
 .timelineItem.right .card::after {
     content: "";
     position: absolute;
-    top: 36px;
+    top: 2.25rem;
     width: 0;
     height: 0;
     border-style: solid;
 }
 
 .timelineItem.left .card::after {
-    right: -14px;
-    border-width: 10px 0 10px 14px;
+    right: -0.875rem;
+    border-width: 0.625rem 0 0.625rem 0.875rem;
     border-color: transparent transparent transparent var(--surface);
-    filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.15));
+    filter: drop-shadow(0 0.75rem 0.875rem rgba(0, 0, 0, 0.15));
 }
 
 .timelineItem.right .card::after {
-    left: -14px;
-    border-width: 10px 14px 10px 0;
+    left: -0.875rem;
+    border-width: 0.625rem 0.875rem 0.625rem 0;
     border-color: transparent var(--surface) transparent transparent;
-    filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.15));
+    filter: drop-shadow(0 0.75rem 0.875rem rgba(0, 0, 0, 0.15));
 }
 
 /* Go top button */
 .toTop {
     position: fixed;
-    right: 18px;
-    bottom: 18px;
-    width: 46px;
-    height: 46px;
-    border-radius: 14px;
+    right: 1.125rem;
+    bottom: 1.125rem;
+    width: max(44px, 2.875rem);
+    height: max(44px, 2.875rem);
+    border-radius: 0.875rem;
     border: 1px solid rgba(0, 0, 0, 0.12);
     background: rgba(245, 245, 245, 0.92);
     color: rgba(33, 33, 33, 0.88);
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 900;
     cursor: pointer;
-    box-shadow: 0 18px 34px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 1.125rem 2.125rem rgba(0, 0, 0, 0.18);
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(0.625rem);
     pointer-events: none;
     transition:
         opacity 0.18s ease,
@@ -346,145 +346,122 @@ body {
 }
 
 .toTop:hover {
-    transform: translateY(-2px);
-}
-
-/* responsive */
-@media (max-width: 840px) {
-    .timelineRail {
-        left: 44px;
-        transform: none;
-    }
-    .timelineDot {
-        left: 44px;
-        transform: none;
-    }
-
-    .timelineItem {
-        justify-content: flex-start !important;
-    }
-
-    .card {
-        width: calc(100% - 74px);
-        margin-left: 74px;
-    }
-
-    .timelineItem.left .card::after,
-    .timelineItem.right .card::after {
-        left: -14px;
-        right: auto;
-        border-width: 10px 14px 10px 0;
-        border-color: transparent var(--surface) transparent transparent;
-    }
+    transform: translateY(-0.125rem);
 }
 
 /* ====================== VERTICAL CATEGORY BUTTONS ====================== */
 .sideButtons {
     display: flex;
     flex-direction: column; /* ← This forces vertical stacking */
-    gap: 14px;
-    width: 180px;
+    gap: 0.875rem;
+    width: 11.25rem;
     z-index: 5;
+}
+
+.sideButtons a {
+    display: grid;
+    place-content: center;
+    min-height: 44px;
 }
 
 /* Left-aligned cards → buttons on the RIGHT of the timeline */
 .timelineItem.left .sideButtons {
     position: absolute;
-    left: calc(50% + 55px);
-    top: 36px;
+    left: calc(50% + 3.4375rem);
+    top: 2.25rem;
 }
 
 /* Right-aligned cards → buttons on the LEFT of the timeline */
 .timelineItem.right .sideButtons {
     position: absolute;
-    right: calc(50% + 55px);
-    top: 36px;
+    right: calc(50% + 3.4375rem);
+    top: 2.25rem;
 }
 
 .cat-btn-2025 {
     background: #22c55e;
     color: #fff;
-    padding: 15px 26px;
-    border-radius: 9999px;
+    padding: 0.9375rem 1.625rem;
+    border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
-    box-shadow: 0 10px 20px -4px rgba(34, 197, 94, 0.35);
+    box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(34, 197, 94, 0.35);
     transition: all 0.25s ease;
-    width: 190px;
+    width: 11.875rem;
 }
 
 .cat-btn-2025:hover {
-    transform: translateY(-4px);
+    transform: translateY(-0.25rem);
     background: #16a34a;
-    box-shadow: 0 16px 28px rgba(34, 197, 94, 0.45);
+    box-shadow: 0 1rem 1.75rem rgba(34, 197, 94, 0.45);
 }
 
 .cat-btn-2024 {
     background: #0ea5e9;
     color: #fff;
-    padding: 15px 26px;
-    border-radius: 9999px;
+    padding: 0.9375rem 1.625rem;
+    border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
-    box-shadow: 0 10px 20px -4px rgba(14, 165, 233, 0.35);
+    box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(14, 165, 233, 0.35);
     transition: all 0.25s ease;
-    width: 190px;
+    width: 11.875rem;
 }
 
 .cat-btn-2024:hover {
-    transform: translateY(-4px);
+    transform: translateY(-0.25rem);
     background: #0284c8;
-    box-shadow: 0 16px 28px rgba(14, 165, 233, 0.45);
+    box-shadow: 0 1rem 1.75rem rgba(14, 165, 233, 0.45);
 }
 
 .cat-btn-2023 {
     background: #f97316;
     color: #fff;
-    padding: 15px 26px;
-    border-radius: 9999px;
+    padding: 0.9375rem 1.625rem;
+    border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
-    box-shadow: 0 10px 20px -4px rgba(249, 115, 22, 0.38);
+    box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(249, 115, 22, 0.38);
     transition: all 0.25s ease;
-    width: 190px;
+    width: 11.875rem;
 }
 
 .cat-btn-2023:hover {
-    transform: translateY(-4px);
+    transform: translateY(-0.25rem);
     background: #ea580c;
-    box-shadow: 0 16px 28px rgba(249, 115, 22, 0.48);
+    box-shadow: 0 1rem 1.75rem rgba(249, 115, 22, 0.48);
 }
 
 .cat-btn-2022 {
     background: #10b981;
     color: #fff;
-    padding: 15px 26px;
-    border-radius: 9999px;
+    padding: 0.9375rem 1.625rem;
+    border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
-    box-shadow: 0 10px 20px -4px rgba(16, 185, 129, 0.35);
+    box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(16, 185, 129, 0.35);
     transition: all 0.25s ease;
-    width: 190px;
+    width: 11.875rem;
 }
 
 .cat-btn-2022:hover {
-    transform: translateY(-4px);
+    transform: translateY(-0.25rem);
     background: #059669;
-    box-shadow: 0 16px 28px rgba(16, 185, 129, 0.45);
+    box-shadow: 0 1rem 1.75rem rgba(16, 185, 129, 0.45);
 }
 
 /* Year Watermark */
 .yearWatermark {
     position: absolute;
-    font-size: 140px;
+    font-size: 8.75rem;
     font-weight: 900;
     color: rgba(0, 0, 0, 0.04);
     pointer-events: none;
@@ -494,42 +471,34 @@ body {
 }
 
 .timelineItem.left .yearWatermark {
-    left: calc(50% + 260px);
+    left: calc(50% + 16.25rem);
     top: 50%;
     transform: translateY(-50%);
 }
 
 .timelineItem.right .yearWatermark {
-    right: calc(50% + 260px);
+    right: calc(50% + 16.25rem);
     top: 50%;
     transform: translateY(-50%);
-}
-
-/* Mobile: buttons move below the card and stay vertical */
-@media (max-width: 840px) {
-    .sideButtons {
-        position: static !important;
-        width: 100%;
-        max-width: 340px;
-        margin: 28px 0 0 74px;
-        gap: 12px;
-    }
 }
 
 /* ====================== LANGUAGE TOGGLE - SMOOTH BOTH WAYS ====================== */
 .lang-toggle {
     position: fixed;
-    top: 20px;
-    left: 80%;
+    top: 1.25rem;
+    right: 3.125%;
     background: #f97316;
-    border-radius: 9999px;
-    padding: 4px;
+    border-radius: 624.9375rem;
+    padding: 0.25rem;
     display: flex;
     align-items: center;
-    width: 150px;
-    height: 50px;
-    box-shadow: 0 10px 20px -4px rgba(249, 115, 22, 0.35);
+    width: 9.375rem;
+    height: max(44px, 3.125rem);
+    box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(249, 115, 22, 0.35);
     cursor: pointer;
+    border: 0;
+    font-family: inherit;
+    text-decoration: none;
     user-select: none;
     overflow: visible;
     z-index: 1000;
@@ -538,26 +507,26 @@ body {
 
 .lang-toggle .slider {
     position: absolute;
-    left: 4px;
-    top: 4px;
-    width: 71px;
-    height: 42px;
+    left: 0.25rem;
+    top: 0.25rem;
+    width: calc(50% - 0.25rem);
+    height: calc(100% - 0.5rem);
     background: #fff; /* solid white for crisp look */
-    border-radius: 9999px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    border-radius: 624.9375rem;
+    box-shadow: 0 0.25rem 0.625rem rgba(0, 0, 0, 0.12);
     z-index: 1;
 }
 
 .lang-toggle.chinese .slider {
-    left: 71px;
+    left: 50%;
 }
 
 .lang-toggle .option {
     flex: 1;
     text-align: center;
-    padding: 10px 12px;
+    padding: 0.625rem 0.75rem;
     font-weight: 700;
-    font-size: 18px;
+    font-size: 1.125rem;
     color: #fff;
     z-index: 2;
     transition: color 0.25s ease;
@@ -568,18 +537,10 @@ body {
     color: #f97316;
 }
 
-/* Responsive */
-@media (max-width: 840px) {
-    .lang-toggle {
-        top: 18px;
-        right: 12px;
-        width: 138px;
-        height: 46px;
-    }
-    .lang-toggle .slider {
-        width: 67px;
-        height: 38px;
-    }
+.lang-toggle:focus-visible,
+.sideButtons a:focus-visible {
+    outline: 3px solid var(--primaryDark);
+    outline-offset: 3px;
 }
 
 /* ====================== ANIMATED DIGITAL MAP BACKGROUND ====================== */
@@ -596,4 +557,70 @@ body {
 
 body {
     background: #e5e5e7; /* light grey base */
+}
+
+@media (max-width: 840px) {
+    .timeline {
+        padding-top: 5rem;
+    }
+
+    .hero {
+        margin-bottom: 2.5rem;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.75rem, 5vw, 2.75rem);
+    }
+
+    .timelineRail,
+    .timelineDot,
+    .yearWatermark {
+        display: none;
+    }
+
+    .timelineItem,
+    .timelineItem.right {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .card {
+        width: min(100%, 32.5rem);
+    }
+
+    .timelineItem.left .sideButtons,
+    .timelineItem.right .sideButtons {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: min(100%, 32.5rem);
+        gap: 0.5rem;
+    }
+
+    .sideButtons a {
+        width: 100%;
+        padding: 0.6rem 0.25rem;
+    }
+
+    .lang-toggle {
+        top: 0.75rem;
+        right: 4%;
+        height: 44px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal.left,
+    .reveal.right {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .pulse {
+        animation: none;
+    }
 }

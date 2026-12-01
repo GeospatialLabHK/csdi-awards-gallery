@@ -1,11 +1,19 @@
-<section class="timeline" aria-label="Company timeline">
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSDI Awards Showcase Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="timeline">
     <canvas id="bgCanvas"></canvas>
     <div class="container">
         <header class="hero">
             <div class="heroBadge">A 4-Year Geospatial Journey</div>
             <h1>CSDI Awards Showcase Gallery</h1>
 
-            <link rel="stylesheet" href="styles.css" />
             <p>
                 To further promote CSDI and enhance public interest in spatial
                 data, GeoLab, established by the Development Bureau, has been
@@ -220,48 +228,14 @@
     <button class="toTop" id="toTop" type="button" aria-label="Go to top">
         ↑
     </button>
-</section>
+</main>
 
-<div class="lang-toggle" id="langToggle">
-    <div class="slider"></div>
-    <span data-lang="en" class="option">EN</span>
+<a href="index_zh.html" class="lang-toggle" aria-label="Switch to Traditional Chinese">
+    <span class="slider" aria-hidden="true"></span>
+    <span data-lang="en" class="option active">EN</span>
     <span data-lang="zh" class="option">繁中</span>
-</div>
+</a>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
 <script src="script.js"></script>
-<script>
-    // ====================== SMOOTH ANIMATION BOTH DIRECTIONS ======================
-    const langToggle = document.getElementById("langToggle");
-    const slider = langToggle.querySelector(".slider");
-
-    const isChinesePage = window.location.href.includes("index_zh.html");
-
-    function initToggle() {
-        const enOption = langToggle.querySelector('[data-lang="en"]');
-        const zhOption = langToggle.querySelector('[data-lang="zh"]');
-
-        slider.style.transition = "none";
-
-        if (isChinesePage) {
-            langToggle.classList.add("chinese");
-            zhOption.classList.add("active");
-            enOption.classList.remove("active");
-        } else {
-            langToggle.classList.remove("chinese");
-            enOption.classList.add("active");
-            zhOption.classList.remove("active");
-        }
-
-        setTimeout(() => {
-            slider.style.transition = "left 0.4s cubic-bezier(0.4, 0, 0.2, 1)";
-        }, 30);
-    }
-
-    langToggle.addEventListener("click", () => {
-        window.location.href = isChinesePage ? "index.html" : "index_zh.html";
-    });
-
-    initToggle();
-</script>
+</body>
+</html>

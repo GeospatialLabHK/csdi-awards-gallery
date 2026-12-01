@@ -1,0 +1,10 @@
+/* Keep the same proportions from Full HD to 4K on landscape displays. */
+:root {
+    font-size: clamp(81.25%, min(0.833333vw, 1.481481vh), 200%);
+}
+
+@media (max-width: 840px) {
+    :root {
+        font-size: 100%;
+    }
+}

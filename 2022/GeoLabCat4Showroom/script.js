@@ -60,33 +60,3 @@ document.getElementById('iframe-container').addEventListener('click', function(e
         hideIframe();
     }
 });
-
-// Adding event listener to the <p1> element to close the modal when it's clicked
-document.querySelector('p1').addEventListener('click', function() {
-    modal.style.display = "none";
-});
-// Explanation for the <p1> element inside #info-modal
-// The <p1> element provides a flashing alert message to instruct users to click
-// outside the modal to close it. The flashing animation enhances its visibility.
-
-// Get the modal and its components
-var modal = document.getElementById("info-modal");
-var infoIcon = document.getElementById("info-icon");
-var closeButton = document.getElementsByClassName("close-button")[0];
-
-// Show the modal when the info icon is clicked
-infoIcon.onclick = function() {
-    modal.style.display = "block";
-}
-
-// Hide the modal when the close button is clicked
-closeButton.onclick = function() {
-    modal.style.display = "none";
-}
-
-// Hide the modal when clicking outside of it
-window.onclick = function(event) {
-    if (event.target == modal) {
-        modal.style.display = "none";
-    }
-}

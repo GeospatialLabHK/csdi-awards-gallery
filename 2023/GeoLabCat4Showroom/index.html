@@ -2,6 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>CodePen - Figure + Figcaption</title>
         <link
             href="https://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700"
@@ -24,13 +25,16 @@
             rel="stylesheet"
             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         />
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.7/prefixfree.min.js"></script>
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.7/prefixfree.min.js"></script>
+        <link rel="stylesheet" href="../../showroom.css" />
     </head>
     <body>
-        <div id="page-title">CSDI Awards 2023</div>
-        <div id="page-title1">🏆</div>
+        <header class="showroom-header">
+            <div id="page-title">CSDI Awards 2023</div>
+            <div id="page-title1">🏆</div>
+        </header>
         <div class="nav">
-            <a href="../../index.html#showcase2023" class="home-btn"
+            <a href="../../index.html#showcase2023" class="home-btn" aria-label="Gallery home"
                 ><i class="fa-solid fa-house"></i
             ></a>
             <a href="../GeoLab Cat1 Showroom/index.html">Upper Primary</a>
@@ -38,94 +42,102 @@
             <a href="../GeoLab Cat3 Showroom/index.html">Senior Secondary</a>
             <a href="../GeoLab Cat4 Showroom/index.html" class="active">Open</a>
         </div>
-        <div id="page-caption">Open Category</div>
-        <div id="page-caption1">4</div>
-        <div id="page-description">
-            Our showroom features geospatial solutions from the public and
-            tertiary students who have been recognized in the Category 4 awards.
-            <br />
-            <br />
-            This year's theme is "Environmental, Social, and Governance" (ESG),
-            which addresses crucial issues for our city's sustainable future.
-            <br />
-            <br />
-            Contestants applied ESG principles to suggest improvements for our
-            city in areas of sustainability, resilience, and diversity. The ESG
-            themes touch upon environmental care, social inclusivity, and
-            resource access, demonstrating the potential of spatial data in
-            problem-solving.
-        </div>
-        <div class="cards-container1">
-            <figure class="image-block">
-                <img alt="" src="pic/busking.png" />
-                <figcaption>
-                    <h3>To Band or to Ban</h3>
-                    <span> Group 10 </span>
-                    <p>
-                        Want to showcase your singing talent without being a
-                        nuisance? Hong Kong has tons of talent, but restrictive
-                        rules make public busking tough. This GIS-powered tool
-                        finds perfect spots: legally allowed, regulated, and
-                        with high foot traffic. Reserve your spot online, sing
-                        freely, and add vibrancy to the city!
-                    </p>
-                    <button
-                        class="read-more-button"
-                        data-link="projs/group10.pdf"
-                    >
-                        View Solution
-                    </button>
-                </figcaption>
-            </figure>
-        </div>
-        <div class="cards-container2">
-            <figure class="image-block">
-                <img alt="" src="pic/urbaneye.png" />
-                <figcaption>
-                    <h3>UrbanEYE</h3>
-                    <span> Group 11 </span>
-                    <p>
-                        As Hong Kong redevelops its old districts, what does
-                        your ideal community look like? Urban Eye uses AI and
-                        big data to create scorecards and analyze deeper
-                        community needs, promoting truly people-centered
-                        redevelopment!
-                        <br />
-                        <br />
-                    </p>
-                    <button
-                        class="read-more-button"
-                        data-link="projs/group11.pdf"
-                    >
-                        View Solution
-                    </button>
-                </figcaption>
-            </figure>
-        </div>
-        <div class="cards-container3">
-            <figure class="image-block">
-                <img alt="" src="pic/brick.png" />
-                <figcaption>
-                    <h3>BrickThroughHK</h3>
-                    <span> Group 9 </span>
-                    <p>
-                        Urban development often feels abstract — it’s hard to
-                        picture how a new building will really affect your
-                        community. Brickthrough Hong Kong uses 3D technology and
-                        geospatial data analysis to visualize planning impacts,
-                        making outcomes tangible and fostering better
-                        stakeholder dialogue!
-                        <br />
-                    </p>
-                    <button
-                        class="read-more-button"
-                        data-link="projs/group9.pdf"
-                    >
-                        View Solution
-                    </button>
-                </figcaption>
-            </figure>
-        </div>
+        <main class="showroom-content">
+            <div class="showroom-intro">
+                <div class="showroom-category">
+                    <div id="page-caption">Open Category</div>
+                    <div id="page-caption1">4</div>
+                </div>
+                <div id="page-description">
+                    Our showroom features geospatial solutions from the public and
+                    tertiary students who have been recognized in the Category 4 awards.
+                    <br />
+                    <br />
+                    This year's theme is "Environmental, Social, and Governance" (ESG),
+                    which addresses crucial issues for our city's sustainable future.
+                    <br />
+                    <br />
+                    Contestants applied ESG principles to suggest improvements for our
+                    city in areas of sustainability, resilience, and diversity. The ESG
+                    themes touch upon environmental care, social inclusivity, and
+                    resource access, demonstrating the potential of spatial data in
+                    problem-solving.
+                </div>
+            </div>
+            <div class="cards-container showroom-projects">
+                <div class="cards-container1">
+                    <figure class="image-block">
+                        <img alt="" src="pic/busking.png" />
+                        <figcaption>
+                            <h3>To Band or to Ban</h3>
+                            <span> Group 10 </span>
+                            <p>
+                                Want to showcase your singing talent without being a
+                                nuisance? Hong Kong has tons of talent, but restrictive
+                                rules make public busking tough. This GIS-powered tool
+                                finds perfect spots: legally allowed, regulated, and
+                                with high foot traffic. Reserve your spot online, sing
+                                freely, and add vibrancy to the city!
+                            </p>
+                            <button
+                                class="read-more-button"
+                                data-link="projs/group10.pdf"
+                            >
+                                View Solution
+                            </button>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="cards-container2">
+                    <figure class="image-block">
+                        <img alt="" src="pic/urbaneye.png" />
+                        <figcaption>
+                            <h3>UrbanEYE</h3>
+                            <span> Group 11 </span>
+                            <p>
+                                As Hong Kong redevelops its old districts, what does
+                                your ideal community look like? Urban Eye uses AI and
+                                big data to create scorecards and analyze deeper
+                                community needs, promoting truly people-centered
+                                redevelopment!
+                                <br />
+                                <br />
+                            </p>
+                            <button
+                                class="read-more-button"
+                                data-link="projs/group11.pdf"
+                            >
+                                View Solution
+                            </button>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="cards-container3">
+                    <figure class="image-block">
+                        <img alt="" src="pic/brick.png" />
+                        <figcaption>
+                            <h3>BrickThroughHK</h3>
+                            <span> Group 9 </span>
+                            <p>
+                                Urban development often feels abstract — it’s hard to
+                                picture how a new building will really affect your
+                                community. Brickthrough Hong Kong uses 3D technology and
+                                geospatial data analysis to visualize planning impacts,
+                                making outcomes tangible and fostering better
+                                stakeholder dialogue!
+                                <br />
+                            </p>
+                            <button
+                                class="read-more-button"
+                                data-link="projs/group9.pdf"
+                            >
+                                View Solution
+                            </button>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </main>
         <div
             id="overlay"
             style="
@@ -152,57 +164,16 @@
                 z-index: 9999;
             "
         >
-            <iframe src="externalContent"></iframe>
+            <iframe title="Project map"></iframe>
             <p1> -- Click empty space to exit StoryMap -- </p1>
         </div>
-        <div class="lang-toggle" id="langToggle">
-            <div class="slider"></div>
-            <span data-lang="en" class="option">EN</span>
+        <a href="index_zh.html" class="lang-toggle" aria-label="Switch to Traditional Chinese">
+            <span class="slider" aria-hidden="true"></span>
+            <span data-lang="en" class="option active">EN</span>
             <span data-lang="zh" class="option">繁中</span>
-        </div>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
-        <script src="script.js"></script>
-        <script>
-            // ====================== SMOOTH ANIMATION BOTH DIRECTIONS ======================
-            const langToggle = document.getElementById("langToggle");
-            const slider = langToggle.querySelector(".slider");
-
-            const isChinesePage =
-                window.location.href.includes("index_zh.html");
-
-            function initToggle() {
-                const enOption = langToggle.querySelector('[data-lang="en"]');
-                const zhOption = langToggle.querySelector('[data-lang="zh"]');
-
-                // 1. Instantly set starting position (opposite side) — no animation yet
-                slider.style.transition = "none";
-
-                if (isChinesePage) {
-                    langToggle.classList.add("chinese");
-                    zhOption.classList.add("active");
-                    enOption.classList.remove("active");
-                } else {
-                    langToggle.classList.remove("chinese");
-                    enOption.classList.add("active");
-                    zhOption.classList.remove("active");
-                }
-
-                // 2. Tiny delay → re-enable animation so it slides in
-                setTimeout(() => {
-                    slider.style.transition =
-                        "left 0.4s cubic-bezier(0.4, 0, 0.2, 1)";
-                }, 30);
-            }
-
-            // Click = switch page
-            langToggle.addEventListener("click", () => {
-                window.location.href = isChinesePage
-                    ? "index.html"
-                    : "index_zh.html";
-            });
-
-            initToggle();
-        </script>
+        </a>
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+        <script defer src="script.js"></script>
+        <script src="../../showroom.js"></script>
     </body>
 </html>

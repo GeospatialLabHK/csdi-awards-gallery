@@ -2,6 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>
             CSDI Awards 2024 - Category 4
         </title>
@@ -15,157 +16,168 @@
                     rel="stylesheet"
                     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
                 />
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.7/prefixfree.min.js"></script>
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.7/prefixfree.min.js"></script>
+        <link rel="stylesheet" href="../../showroom.css" />
     </head>
     <body>
-        <div id="page-title">
-            CSDI Awards 2024
-        </div>
-        <div id="page-title1">
-            🏆
-        </div>
+        <header class="showroom-header">
+            <div id="page-title">
+                CSDI Awards 2024
+            </div>
+            <div id="page-title1">
+                🏆
+            </div>
+        </header>
         <div class="nav">
-                <a href="../../index.html#showcase2024" class="home-btn"><i class="fa-solid fa-house"></i></a>
+                <a href="../../index.html#showcase2024" class="home-btn" aria-label="Gallery home"><i class="fa-solid fa-house"></i></a>
                 <a href="../GeoLabCat1Showroom/index.html">Upper Primary</a>
                 <a href="../GeoLabCat2Showroom/index.html" >Junior Secondary</a>
                 <a href="../GeoLabCat3Showroom/index.html">Senior Secondary</a>
                 <a href="../GeoLabCat4Showroom/index.html" class="active" >Open</a>
             </div>
-        <div id="page-caption">
-            Open Category
-        </div>
-        <div id="page-caption1">
-            4
-        </div>
-        <div id="page-description">
-            Welcome to our showroom, showcasing geospatial solutions from the public and tertiary students celebrated in the Category 4 awards.
-            <br>
-            <br>
-            The CSDI Awards 2024, themed "Present Spatial Data · Map our Future" highlight how spatial data can shape our cities’ tomorrow.
-            <br/>
-            <br/>
-            Each entry features an map-centric prototype that allows users to input data or interact with it, which then undergoes different processes to generate the desired output, addressing the user's needs or solving a problem.
-        </div>
-        <div class="cards-container1">
-            <figure class="image-block">
-                <h1>
-                    Home Away From Home: Introducing ReNEST
-                </h1>
-                <img alt="" src="pic/renest.png"/>
-                <figcaption>
-                    <h2>
-                        More Info
-                    </h2>
-                    <span>
-                        GISology
-                    </span>
-                    <p>
-                        <br>
-                        Newcomers struggle with rental searches due to poor recommendations. This group created an AI and GIS-powered platform to deliver personalized, accurate rental options in urban areas, enhancing efficiency.
-                        <br>
-                    </p>
-                    <div class="button-row">
-                        <button class="read-more-button" data-link="projs/C4-48.pdf">
-                            View Solution
-                        </button><button class="video-button" data-video="projs/C4-48.mp4">
-                                                <i class="fas fa-video"></i>
-                                            </button>
+        <main class="showroom-content">
+            <div class="showroom-intro">
+                <div class="showroom-category">
+                    <div id="page-caption">
+                        Open Category
+                    </div>
+                    <div id="page-caption1">
+                        4
+                    </div>
+                </div>
+                <div id="page-description">
+                    Welcome to our showroom, showcasing geospatial solutions from the public and tertiary students celebrated in the Category 4 awards.
+                    <br>
+                    <br>
+                    The CSDI Awards 2024, themed "Present Spatial Data · Map our Future" highlight how spatial data can shape our cities’ tomorrow.
+                    <br/>
+                    <br/>
+                    Each entry features an map-centric prototype that allows users to input data or interact with it, which then undergoes different processes to generate the desired output, addressing the user's needs or solving a problem.
+                </div>
+            </div>
+            <div class="cards-container showroom-projects">
+                <div class="cards-container1">
+                    <figure class="image-block">
+                        <h1>
+                            Home Away From Home: Introducing ReNEST
+                        </h1>
+                        <img alt="" src="pic/renest.png"/>
+                        <figcaption>
+                            <h2>
+                                More Info
+                            </h2>
+                            <span>
+                                GISology
+                            </span>
+                            <p>
+                                <br>
+                                Newcomers struggle with rental searches due to poor recommendations. This group created an AI and GIS-powered platform to deliver personalized, accurate rental options in urban areas, enhancing efficiency.
+                                <br>
+                            </p>
+                            <div class="button-row">
+                                <button class="read-more-button" data-link="projs/C4-48.pdf">
+                                    View Solution
+                                </button><button class="video-button" data-video="projs/C4-48.mp4">
+                                                        <i class="fas fa-video"></i>
+                                                    </button>
 
 
-                </figcaption>
-            </figure>
-        </div>
-        <div class="cards-container2">
-            <figure class="image-block">
-                <h1>
-                    TreeWise
-                </h1>
-                <img alt="" src="pic/tree.png"/>
-                <figcaption>
-                    <h2>
-                        More Info
-                    </h2>
-                    <span>
-                        Spatial Innovators
-                    </span>
-                    <p>
-                        <br>
-                        Tree management lacks updated spatial data. This group’s GIS/AI solution automates tree detection and health analysis in Hong Kong, offering a centralized dashboard for district-based tree analytics.
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="cards-container2">
+                    <figure class="image-block">
+                        <h1>
+                            TreeWise
+                        </h1>
+                        <img alt="" src="pic/tree.png"/>
+                        <figcaption>
+                            <h2>
+                                More Info
+                            </h2>
+                            <span>
+                                Spatial Innovators
+                            </span>
+                            <p>
+                                <br>
+                                Tree management lacks updated spatial data. This group’s GIS/AI solution automates tree detection and health analysis in Hong Kong, offering a centralized dashboard for district-based tree analytics.
 
-                        <br>
-                    </p>
-                    <div class="button-row">
-                        <button class="read-more-button" data-link="projs/C4-10.pdf">
-                            View Solution
-                        </button><button class="video-button" data-video="projs/C4-10.mp4">
-                                                <i class="fas fa-video"></i>
-                                            </button>
-
-
-                </figcaption>
-            </figure>
-        </div>
-        <div class="cards-container3">
-            <figure class="image-block">
-                <h1>
-                    Citywalk in <br> Hong Kong
-                </h1>
-                <img alt="" src="pic/citywalk1.png"/>
-                <figcaption>
-                    <h2>
-                        More Info
-                    </h2>
-                    <span>
-                        Z Generation Walk
-                    </span>
-                    <p>
-                        <br>
-                        The 2023 Tourism Survey highlighted Citywalk’s popularity. This group’s mobile app uses AI and spatial data to customize walking routes, enhancing user experience.
-                        <br>
-                    </p>
-                    <div class="button-row">
-                        <button class="read-more-button" data-link="projs/C4-35.pdf">
-                            View StoryMap
-                        </button><button class="video-button" data-video="projs/C4-35.mp4">
-                                                <i class="fas fa-video"></i>
-                                            </button>
+                                <br>
+                            </p>
+                            <div class="button-row">
+                                <button class="read-more-button" data-link="projs/C4-10.pdf">
+                                    View Solution
+                                </button><button class="video-button" data-video="projs/C4-10.mp4">
+                                                        <i class="fas fa-video"></i>
+                                                    </button>
 
 
-                </figcaption>
-            </figure>
-        </div>
-        <div class="cards-container4">
-            <figure class="image-block">
-                <h1>
-                    walkabout HK
-                </h1>
-                <img alt="" src="pic/walkabout.png"/>
-                <figcaption>
-                    <h2>
-                        More Info
-                    </h2>
-                    <span>
-                        Strolling with Data
-                    </span>
-                    <p>
-                        <br>
-                        Hong Kong’s dense city layout hinders new walking route discovery. Walkabout HK offers detailed, AI-generated walking paths with geospatial data and road info for residents and tourists.
-                        <br>
-                    </p>
-                    <div class="button-row">
-                        <button class="read-more-button" data-link="projs/C4-43.pdf">
-                            View Solution
-                        </button><button class="video-button" data-video="projs/C4-43.mp4">
-                                                <i class="fas fa-video"></i>
-                                            </button>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="cards-container3">
+                    <figure class="image-block">
+                        <h1>
+                            Citywalk in <br> Hong Kong
+                        </h1>
+                        <img alt="" src="pic/citywalk1.png"/>
+                        <figcaption>
+                            <h2>
+                                More Info
+                            </h2>
+                            <span>
+                                Z Generation Walk
+                            </span>
+                            <p>
+                                <br>
+                                The 2023 Tourism Survey highlighted Citywalk’s popularity. This group’s mobile app uses AI and spatial data to customize walking routes, enhancing user experience.
+                                <br>
+                            </p>
+                            <div class="button-row">
+                                <button class="read-more-button" data-link="projs/C4-35.pdf">
+                                    View StoryMap
+                                </button><button class="video-button" data-video="projs/C4-35.mp4">
+                                                        <i class="fas fa-video"></i>
+                                                    </button>
 
 
-                </figcaption>
-            </figure>
-        </div>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="cards-container4">
+                    <figure class="image-block">
+                        <h1>
+                            walkabout HK
+                        </h1>
+                        <img alt="" src="pic/walkabout.png"/>
+                        <figcaption>
+                            <h2>
+                                More Info
+                            </h2>
+                            <span>
+                                Strolling with Data
+                            </span>
+                            <p>
+                                <br>
+                                Hong Kong’s dense city layout hinders new walking route discovery. Walkabout HK offers detailed, AI-generated walking paths with geospatial data and road info for residents and tourists.
+                                <br>
+                            </p>
+                            <div class="button-row">
+                                <button class="read-more-button" data-link="projs/C4-43.pdf">
+                                    View Solution
+                                </button><button class="video-button" data-video="projs/C4-43.mp4">
+                                                        <i class="fas fa-video"></i>
+                                                    </button>
+
+
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </main>
         <div id="overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4); z-index: 999;"></div>
         <div id="iframe-container" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.8); z-index: 9999;">
-            <iframe src="externalContent"></iframe>
+            <iframe title="Project map"></iframe>
             <p1>
                 -- Click empty space to exit StoryMap --
             </p1>
@@ -176,50 +188,13 @@
                         -- Click empty space to exit --
                     </p1>
                 </div>
-        <div class="lang-toggle" id="langToggle">
-                <div class="slider"></div>
-                <span data-lang="en" class="option">EN</span>
+        <a href="index_zh.html" class="lang-toggle" aria-label="Switch to Traditional Chinese">
+                <span class="slider" aria-hidden="true"></span>
+                <span data-lang="en" class="option active">EN</span>
                 <span data-lang="zh" class="option">繁中</span>
-            </div>
-            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
-            <script src="script.js"></script>
-            <script>
-                // ====================== SMOOTH ANIMATION BOTH DIRECTIONS ======================
-                const langToggle = document.getElementById("langToggle");
-                const slider = langToggle.querySelector(".slider");
-
-                const isChinesePage = window.location.href.includes("index_zh.html");
-
-                function initToggle() {
-                    const enOption = langToggle.querySelector('[data-lang="en"]');
-                    const zhOption = langToggle.querySelector('[data-lang="zh"]');
-
-                    // 1. Instantly set starting position (opposite side) — no animation yet
-                    slider.style.transition = "none";
-
-                    if (isChinesePage) {
-                        langToggle.classList.add("chinese");
-                        zhOption.classList.add("active");
-                        enOption.classList.remove("active");
-                    } else {
-                        langToggle.classList.remove("chinese");
-                        enOption.classList.add("active");
-                        zhOption.classList.remove("active");
-                    }
-
-                    // 2. Tiny delay → re-enable animation so it slides in
-                    setTimeout(() => {
-                        slider.style.transition = "left 0.4s cubic-bezier(0.4, 0, 0.2, 1)";
-                    }, 30);
-                }
-
-                // Click = switch page
-                langToggle.addEventListener("click", () => {
-                    window.location.href = isChinesePage ? "index.html" : "index_zh.html";
-                });
-
-                initToggle();
-            </script>
+            </a>
+            <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+            <script defer src="script.js"></script>
+            <script src="../../showroom.js"></script>
     </body>
 </html>

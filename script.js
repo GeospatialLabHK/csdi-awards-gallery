@@ -72,15 +72,13 @@ function initDigitalMapBackground() {
 
   function resize() {
     dpr = window.devicePixelRatio || 1;
-    width = window.innerWidth;
-    height = window.innerHeight;
+    const scale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+    width = window.innerWidth / scale;
+    height = window.innerHeight / scale;
 
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
-    canvas.style.width = width + "px";
-    canvas.style.height = height + "px";
-
-    ctx.scale(dpr, dpr);
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+    ctx.setTransform(dpr * scale, 0, 0, dpr * scale, 0, 0);
     points = Array.from({ length: 58 }, () => new Point()); // more points for density
   }
 
