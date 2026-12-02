@@ -209,6 +209,7 @@ body {
 .showroom-projects .project-details span {
     font-size: max(16px, 1rem);
     line-height: 1.45;
+    text-align: left;
 }
 
 .showroom-projects figure.image-block .project-details span {
