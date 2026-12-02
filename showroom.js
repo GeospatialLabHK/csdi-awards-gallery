@@ -1,9 +1,17 @@
-const projectCards = document.querySelectorAll(".showroom-projects figure.image-block");
+const projectCardSelector = ".showroom-projects figure.image-block";
+const projectCards = document.querySelectorAll(projectCardSelector);
+const pinnedProjectDetails = new WeakSet();
 
 function setProjectDetails(card, expanded) {
+    if (!expanded) pinnedProjectDetails.delete(card);
     card.classList.toggle("is-expanded", expanded);
     card.querySelector(".project-details-toggle").setAttribute("aria-expanded", expanded);
     card.querySelector(".project-details").hidden = !expanded;
+}
+
+function pinProjectDetails(card) {
+    pinnedProjectDetails.add(card);
+    setProjectDetails(card, true);
 }
 
 projectCards.forEach((card, index) => {
@@ -24,24 +32,30 @@ projectCards.forEach((card, index) => {
     card.classList.add("has-details");
     setProjectDetails(card, false);
 
-    let pinned = false;
-
-    function toggleDetails() {
-        pinned = !pinned;
-        setProjectDetails(card, pinned);
-    }
-
-    toggle.addEventListener("click", toggleDetails);
-    card.addEventListener("click", (event) => {
-        if (!event.target.closest("figcaption")) toggleDetails();
+    toggle.addEventListener("click", () => {
+        if (pinnedProjectDetails.has(card)) setProjectDetails(card, false);
+        else pinProjectDetails(card);
     });
 
     card.addEventListener("pointerenter", (event) => {
         if (event.pointerType === "mouse") setProjectDetails(card, true);
     });
     card.addEventListener("pointerleave", (event) => {
-        if (event.pointerType === "mouse" && !pinned && !details.contains(document.activeElement)) {
+        if (event.pointerType === "mouse" && !pinnedProjectDetails.has(card) && !details.contains(document.activeElement)) {
             setProjectDetails(card, false);
         }
     });
+});
+
+document.addEventListener("click", ({ target }) => {
+    if (!(target instanceof Element) || target.closest("button, a[href], #iframe-container, #video-container")) return;
+
+    const clickedCard = target.closest(projectCardSelector);
+    const wasExpanded = clickedCard?.classList.contains("is-expanded");
+
+    document.querySelectorAll(`${projectCardSelector}.is-expanded`).forEach((card) => {
+        setProjectDetails(card, false);
+    });
+
+    if (clickedCard && !wasExpanded) pinProjectDetails(clickedCard);
 });

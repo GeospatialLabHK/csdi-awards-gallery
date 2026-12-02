@@ -127,7 +127,6 @@ body {
 
 .showroom-content .showroom-projects:has(> :last-child:nth-child(3)) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    max-width: 55.625rem;
 }
 
 .showroom-projects > div {
