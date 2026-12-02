@@ -121,7 +121,7 @@ body {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1.25rem;
     padding: 0;
-    margin: 1rem 0 0;
+    margin: 0;
     max-width: none;
 }
 
@@ -140,9 +140,8 @@ body {
 .showroom-projects figure.image-block {
     width: 100%;
     min-width: 0;
-    height: auto;
-    max-height: min(31.375rem, 49vh);
-    aspect-ratio: 9 / 16;
+    /* Match the 2025 Senior Secondary tiles at the reference scale. */
+    height: 37.375rem;
     margin: 0;
     border-radius: 0.5rem;
 }
@@ -280,28 +279,6 @@ body {
     max-height: 76vh;
 }
 
-@media (width > 1100px) and (orientation: landscape) {
-    .showroom-content .showroom-projects {
-        align-self: stretch;
-        min-height: min(31.375rem, 49vh);
-        margin-top: 0;
-    }
-
-    .showroom-projects > div {
-        display: flex;
-    }
-
-    .showroom-projects figure.image-block {
-        max-height: none;
-        aspect-ratio: auto;
-    }
-
-    .showroom-projects figure.image-block > img {
-        position: absolute;
-        inset: 0;
-    }
-}
-
 @media (max-height: 860px) and (min-width: 1101px) {
     .showroom-header {
         min-height: 16rem;
@@ -354,12 +331,6 @@ body {
     .showroom-content .showroom-projects,
     .showroom-content .showroom-projects:has(> :last-child:nth-child(3)) {
         grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-        max-width: none;
-        margin: 0;
-    }
-
-    .showroom-projects figure.image-block {
-        max-height: none;
     }
 }
 
