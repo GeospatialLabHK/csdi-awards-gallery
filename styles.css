@@ -81,6 +81,7 @@ body {
     margin: 0.625rem auto 0;
     max-width: 47.5rem;
     color: var(--muted);
+    font-size: 1.0625rem;
     line-height: 1.6;
 }
 
@@ -208,6 +209,7 @@ body {
 
 .cardBody p {
     color: var(--muted);
+    font-size: 1.125rem;
     line-height: 1.65;
     margin-bottom: 0.75rem;
 }
@@ -362,6 +364,8 @@ body {
     display: grid;
     place-content: center;
     min-height: 44px;
+    font-size: 1.03125rem;
+    line-height: 1.25rem;
 }
 
 /* Left-aligned cards → buttons on the RIGHT of the timeline */
@@ -384,7 +388,6 @@ body {
     padding: 0.9375rem 1.625rem;
     border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
     box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(34, 197, 94, 0.35);
@@ -404,7 +407,6 @@ body {
     padding: 0.9375rem 1.625rem;
     border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
     box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(14, 165, 233, 0.35);
@@ -424,7 +426,6 @@ body {
     padding: 0.9375rem 1.625rem;
     border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
     box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(249, 115, 22, 0.38);
@@ -444,7 +445,6 @@ body {
     padding: 0.9375rem 1.625rem;
     border-radius: 624.9375rem;
     font-weight: 700;
-    font-size: 0.9375rem;
     text-decoration: none;
     text-align: center;
     box-shadow: 0 0.625rem 1.25rem -0.25rem rgba(16, 185, 129, 0.35);
