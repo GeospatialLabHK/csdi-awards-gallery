@@ -280,6 +280,28 @@ body {
     max-height: 76vh;
 }
 
+@media (width > 1100px) and (orientation: landscape) {
+    .showroom-content .showroom-projects {
+        align-self: stretch;
+        min-height: min(31.375rem, 49vh);
+        margin-top: 0;
+    }
+
+    .showroom-projects > div {
+        display: flex;
+    }
+
+    .showroom-projects figure.image-block {
+        max-height: none;
+        aspect-ratio: auto;
+    }
+
+    .showroom-projects figure.image-block > img {
+        position: absolute;
+        inset: 0;
+    }
+}
+
 @media (max-height: 860px) and (min-width: 1101px) {
     .showroom-header {
         min-height: 16rem;
